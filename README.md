@@ -8,6 +8,14 @@ I’m looking for **AI/ML internships** in Islamabad–Rawalpindi and part-time 
 
 ## Selected AI projects
 
+### [Living World 2.0 · Willowbrook](https://github.com/haseeb0033/living-world) · Multi-agent simulation
+
+A 3D town with twenty fictional residents, a simulated economy, and reproducible policy experiments. The project integrates the pinned STMU Mohalla engine and runs with offline Autopilot or Stub policies.
+
+[![Actual Willowbrook interface with the resident activity feed](https://raw.githubusercontent.com/haseeb0033/living-world/main/docs/images/willowbrook.jpg)](https://github.com/haseeb0033/living-world)
+
+[Installation and first run](https://github.com/haseeb0033/living-world#quick-start) · [Simulated outcomes and experiment guide](https://github.com/haseeb0033/living-world#experiment-lab). For three matched seeds, all three fixed-control towns collapsed (8/8/9 residents left); all combined-policy towns survived to day 21 (20/20/19). This is simulated evidence from a small sample, not a real-world forecast.
+
 ### [Roman Urdu Review Triage](https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-review-triage) · NLP
 
 Can a support team catch more negative feedback while reading fewer comments? On **3,854 held-out comments**, combining word and character features caught **24 more negatives** and flagged **41 fewer comments** than the word-only baseline. Recall reached 83.8%, short of the 85% target.
@@ -28,8 +36,14 @@ On 27 synthetic variations of one receipt layout, mean angular error was **0.019
 
 ## More work
 
-| Project | Engineering focus |
+| Project (source, setup and expected outputs) | Engineering focus |
 | --- | --- |
+| [Bazaar Link](https://github.com/haseeb0033/bazaar-link) | Local NLP candidate matching for synthetic grocery SKU lists, with manual review for uncertain results. |
+| [Bug-to-Ticket](https://github.com/haseeb0033/bug-to-ticket) | Browser-based QA evidence grouping, Markdown tickets and an intentionally broken/fixed cart replay. |
+| [ParcelOps](https://github.com/haseeb0033/parcelops) | Rule-based shipment risk queue and CSV workflow with demo data. |
+| [CivicFix Neighborhood](https://github.com/haseeb0033/civicfix-neighborhood) | Local browser civic issue tracker with a clearly labeled interface mockup. |
+| [HSB Professor AI](https://github.com/haseeb0033/HSB-AI-PROFESSOR-) | Android study companion with offline flashcard practice and optional Gemini features. |
+| [Car Membership System](https://github.com/haseeb0033/CAR-MEMBERSHIP-SYSTEM) | Java Swing/MySQL educational vehicle membership demo. |
 | [Steel Defect Review Queue](https://github.com/haseeb0033/daily-tools/tree/main/2026-12-26-steel-review) | Compare a neural network with a random forest and examine when the model should defer to an inspector. |
 | [Read-only PR Agent](https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-mcp-pr-agent) | Expose pull request evidence through Model Context Protocol tools with dry-run notifications. |
 | [Smart Phone Assistant](https://github.com/haseeb0033/smart-phone-assistant) | Preview multilingual commands and export reminders to a calendar from a React app. |
