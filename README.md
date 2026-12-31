@@ -34,6 +34,13 @@ Three regions of a scanned form vote on how far to rotate it before OCR. If thei
 
 On 27 synthetic variations of one receipt layout, mean angular error was **0.019°** versus **2.323°** for a PCA baseline. Real camera images and OCR accuracy still need evaluation.
 
+## Public MCP server listings
+
+Both AI-assisted course practice servers are available on the MCPServers.org directory (approved December 30, 2026). These are public demos, not production services or certification claims.
+
+- [PR Agent MCP](https://mcpservers.org/servers/pr-agent-mcp-hosted-vercel-app) · [Source and setup](https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-mcp-pr-agent) — read-only PR evidence and dry-run CI notification previews.
+- [Sentiment MCP](https://mcpservers.org/servers/sentiment-mcp-hosted-vercel-app) · [Source and setup](https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-mcp-sentiment-review) — English sentiment analysis baseline and review routing.
+
 ## More work
 
 | Project (source, setup and expected outputs) | Engineering focus |
