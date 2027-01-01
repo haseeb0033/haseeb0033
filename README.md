@@ -4,6 +4,8 @@
 
 I’m looking for **AI/ML internships** in Islamabad–Rawalpindi and part-time remote opportunities. I’m especially interested in multilingual NLP, computer vision and AI agents that show the evidence behind their answers.
 
+**[Live portfolio — 23 working demos and case studies](https://haseeb0033.github.io/ai-engineering-portfolio/)**
+
 [Connect on LinkedIn](https://www.linkedin.com/in/abdul-haseeb-065053394/) · [Hugging Face](https://huggingface.co/Haseeb0033) · [Try the PR review demo](https://pr-agent-mcp-hosted.vercel.app/) · [All repositories](https://github.com/haseeb0033?tab=repositories)
 
 ## Selected AI projects
@@ -14,7 +16,7 @@ A 3D town with twenty fictional residents, a simulated economy, and reproducible
 
 [![Actual Willowbrook interface with the resident activity feed](https://raw.githubusercontent.com/haseeb0033/living-world/main/docs/images/willowbrook.jpg)](https://github.com/haseeb0033/living-world)
 
-[Installation and first run](https://github.com/haseeb0033/living-world#quick-start) · [Simulated outcomes and experiment guide](https://github.com/haseeb0033/living-world#experiment-lab). For three matched seeds, all three fixed-control towns collapsed (8/8/9 residents left); all combined-policy towns survived to day 21 (20/20/19). This is simulated evidence from a small sample, not a real-world forecast.
+[Try the live Autopilot experiment lab](https://haseeb0033.github.io/living-world/autopilot/) · [Installation and first run](https://github.com/haseeb0033/living-world#quick-start) · [Simulated outcomes and experiment guide](https://github.com/haseeb0033/living-world#experiment-lab). For three matched seeds, all three fixed-control towns collapsed (8/8/9 residents left); all combined-policy towns survived to day 21 (20/20/19). This is simulated evidence from a small sample, not a real-world forecast.
 
 ### [Roman Urdu Review Triage](https://github.com/haseeb0033/daily-tools/tree/main/2026-12-27-review-triage) · NLP
 
@@ -61,6 +63,6 @@ Both AI-assisted course practice servers are available on the MCPServers.org dir
 - **Programming** · Python, Java, C++, JavaScript, Git and REST APIs
 - **AI and evaluation** · scikit-learn, TensorFlow/Keras, PyTorch coursework, retrieval-augmented generation and regression testing
 - **Leadership** · Joint Secretary, AI Innovation Society
-- **Training** · [Hugging Face Agents Course — Certificate of Excellence](https://huggingface.co/datasets/agents-course/final-certificates/blob/main/certificates/Haseeb0033/2026-12-26.png) · [AWS Educate — Introduction to Generative AI](https://www.credly.com/badges/edefecda-e871-4824-a0ad-807fedd43499/public_url) · OpenCV University VLM and PyTorch Bootcamps
+- **Training** · [Hugging Face Agents Course — Certificate of Excellence](https://huggingface.co/datasets/agents-course/final-certificates/blob/main/certificates/Haseeb0033/2026-12-26.png) · [AWS Educate — Introduction to Generative AI](https://www.credly.com/badges/edefecda-e871-4824-a0ad-807fedd43499/public_url) · OpenCV University VLM and PyTorch Bootcamps · [Anthropic AI Fluency](https://academy.claude.com/verify/804c75959bf901af07b4e977e6a83070) · [Linux Foundation Kubeflow LFS147](https://www.credly.com/badges/c3ac014c-c3bc-4c2c-b8fd-869496ed0f82/public_url)
 
 My portfolio includes academic team projects and AI-assisted development. The [project index](https://github.com/haseeb0033/daily-tools) links to source code, reproducible examples and evaluation notes.
